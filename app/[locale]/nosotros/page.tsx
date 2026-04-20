@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Nosotros — 20 Años de Experiencia Dental',
@@ -21,7 +22,7 @@ export default function NosotrosPage() {
       {/* Hero */}
       <section className="bg-[#1B2A4A] pt-40 pb-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">
+          <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
             Nuestra historia
           </span>
           <h1 className="text-display text-white text-5xl lg:text-7xl font-light leading-tight mb-8 max-w-3xl">
@@ -37,7 +38,7 @@ export default function NosotrosPage() {
       <section className="bg-white py-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div className="bg-[#F7F3EE] rounded-2xl p-10 border border-[#E5E0D8]">
-            <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">
+            <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
               Misión
             </span>
             <p className="text-display text-[#1B2A4A] text-2xl font-light leading-relaxed">
@@ -45,7 +46,7 @@ export default function NosotrosPage() {
             </p>
           </div>
           <div className="bg-[#1B2A4A] rounded-2xl p-10">
-            <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">
+            <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
               Visión
             </span>
             <p className="text-display text-white text-2xl font-light leading-relaxed">
@@ -71,7 +72,7 @@ export default function NosotrosPage() {
               <div key={v.title} className="bg-white rounded-xl p-6 border border-[#E5E0D8]">
                 <div className="w-8 h-0.5 bg-[#C8974A] mb-4" />
                 <h3 className="text-[#1B2A4A] font-semibold mb-2">{v.title}</h3>
-                <p className="text-[#6B7280] text-sm leading-relaxed">{v.desc}</p>
+                <p className="text-[#6B7280] text-base leading-relaxed">{v.desc}</p>
               </div>
             ))}
           </div>
@@ -83,7 +84,7 @@ export default function NosotrosPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">
+              <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
                 Respaldo institucional
               </span>
               <h2 className="text-display text-[#1B2A4A] text-4xl font-light mb-6">
@@ -101,22 +102,33 @@ export default function NosotrosPage() {
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="text-[#C8974A] mt-0.5 shrink-0">
                       <path d="M3 8l4 4 6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
-                    <span className="text-[#6B7280] text-sm leading-relaxed">{item}</span>
+                    <span className="text-[#6B7280] text-base leading-relaxed">{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="bg-[#F7F3EE] rounded-2xl p-10 text-center">
-              <div className="text-display text-[#1B2A4A] text-7xl font-light mb-2">20</div>
-              <div className="text-[#C8974A] text-sm font-medium uppercase tracking-widest mb-6">años de experiencia</div>
-              <div className="grid grid-cols-2 gap-6 text-center">
-                <div>
-                  <div className="text-display text-[#1B2A4A] text-4xl font-light">8</div>
-                  <div className="text-[#6B7280] text-xs uppercase tracking-wide mt-1">Especialistas</div>
-                </div>
-                <div>
-                  <div className="text-display text-[#1B2A4A] text-4xl font-light">5</div>
-                  <div className="text-[#6B7280] text-xs uppercase tracking-wide mt-1">Especialidades</div>
+            <div className="rounded-2xl overflow-hidden relative aspect-[4/3]">
+              <Image
+                src="/images/equipo.jpeg"
+                alt="Equipo completo de Clínica Colombiana de Prótesis Dentales"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1B2A4A]/80 to-transparent p-6">
+                <div className="flex gap-8">
+                  <div className="text-center">
+                    <div className="text-display text-white text-3xl font-light">20</div>
+                    <div className="text-[#C8974A] text-xs uppercase tracking-widest mt-1">años</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-display text-white text-3xl font-light">8</div>
+                    <div className="text-[#C8974A] text-xs uppercase tracking-widest mt-1">especialistas</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-display text-white text-3xl font-light">5</div>
+                    <div className="text-[#C8974A] text-xs uppercase tracking-widest mt-1">especialidades</div>
+                  </div>
                 </div>
               </div>
             </div>

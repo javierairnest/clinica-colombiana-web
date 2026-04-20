@@ -16,28 +16,20 @@ export function Hero() {
 
   return (
     <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#1B2A4A]">
-      {/* Layered background */}
+      {/* Video background */}
       <div className="absolute inset-0">
-        {/* Geometric overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#1B2A4A] via-[#1B2A4A]/95 to-[#0D1A30]" />
-        {/* Gold accent diagonal */}
-        <div
-          className="absolute top-0 right-0 w-1/2 h-full opacity-[0.04]"
-          style={{
-            background: 'linear-gradient(135deg, transparent 40%, #C8974A 100%)',
-          }}
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover"
+          src="/videos/hero.webm"
         />
-        {/* Grain texture */}
-        <div
-          className="absolute inset-0 opacity-[0.03]"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`,
-            backgroundSize: '200px',
-          }}
-        />
-        {/* Decorative circle */}
-        <div className="absolute -bottom-32 -right-32 w-[600px] h-[600px] rounded-full border border-[#C8974A]/10" />
-        <div className="absolute -bottom-48 -right-48 w-[800px] h-[800px] rounded-full border border-[#C8974A]/5" />
+        {/* Dark overlay so text is readable */}
+        <div className="absolute inset-0 bg-[#1B2A4A]/65" />
+        {/* Bottom gradient for smooth transition */}
+        <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-[#1B2A4A] to-transparent" />
       </div>
 
       {/* Content */}
@@ -49,7 +41,7 @@ export function Hero() {
             style={{ animationDelay: '100ms' }}
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#C8974A]" />
-            <span className="text-[#C8974A] text-xs font-medium uppercase tracking-widest">
+            <span className="text-[#C8974A] text-sm font-medium uppercase tracking-widest">
               {t('tagline')}
             </span>
           </div>
@@ -63,7 +55,7 @@ export function Hero() {
           </h1>
 
           <p
-            className="text-white/60 text-lg leading-relaxed max-w-lg mb-10 animate-fade-up"
+            className="text-white/60 text-xl leading-relaxed max-w-lg mb-10 animate-fade-up"
             style={{ animationDelay: '350ms' }}
           >
             {t('subheadline')}
@@ -94,7 +86,7 @@ export function Hero() {
               className="bg-[#1B2A4A]/80 backdrop-blur-sm px-6 py-5 flex flex-col items-center gap-1"
             >
               <span className="text-display text-white text-3xl font-light">{value}</span>
-              <span className="text-white/50 text-xs uppercase tracking-wider text-center">
+              <span className="text-white/50 text-sm uppercase tracking-wider text-center">
                 {st(key)}
               </span>
             </div>

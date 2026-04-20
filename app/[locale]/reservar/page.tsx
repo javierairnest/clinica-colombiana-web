@@ -77,7 +77,7 @@ export default function ReservarPage() {
             </svg>
           </div>
           <h1 className="text-display text-[#1B2A4A] text-4xl font-light mb-4">¡Cita solicitada!</h1>
-          <p className="text-[#6B7280] leading-relaxed mb-6">
+          <p className="text-[#6B7280] text-base leading-relaxed mb-6">
             Hemos recibido tu solicitud para el <strong>{form.date}</strong> a las <strong>{form.time}</strong> con <strong>{form.doctor}</strong>.
             Te contactaremos en las próximas 2 horas para confirmar.
           </p>
@@ -115,7 +115,7 @@ export default function ReservarPage() {
                   }`}>
                     {i < step ? '✓' : i + 1}
                   </div>
-                  <span className="text-xs hidden sm:block">{s}</span>
+                  <span className="text-sm hidden sm:block">{s}</span>
                 </div>
                 {i < steps.length - 1 && (
                   <div className={`flex-1 h-px mx-2 ${i < step ? 'bg-[#C8974A]' : 'bg-white/10'}`} />
@@ -134,7 +134,7 @@ export default function ReservarPage() {
           {step === 0 && (
             <div>
               <h2 className="text-display text-[#1B2A4A] text-2xl font-light mb-2">¿Qué especialidad necesitas?</h2>
-              <p className="text-[#6B7280] text-sm mb-6">Si no estás seguro, selecciona la última opción.</p>
+              <p className="text-[#6B7280] text-base mb-6">Si no estás seguro, selecciona la última opción.</p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 {specialties.map((sp) => (
                   <button
@@ -147,7 +147,7 @@ export default function ReservarPage() {
                     }`}
                   >
                     <span className="text-xl mb-2 block">{sp.icon}</span>
-                    <span className="text-[#1B2A4A] text-sm font-medium">{sp.name}</span>
+                    <span className="text-[#1B2A4A] text-base font-medium">{sp.name}</span>
                   </button>
                 ))}
               </div>
@@ -158,7 +158,7 @@ export default function ReservarPage() {
           {step === 1 && (
             <div>
               <h2 className="text-display text-[#1B2A4A] text-2xl font-light mb-2">Elige tu especialista</h2>
-              <p className="text-[#6B7280] text-sm mb-6">Todos nuestros especialistas están altamente calificados.</p>
+              <p className="text-[#6B7280] text-base mb-6">Todos nuestros especialistas están altamente calificados.</p>
               <div className="space-y-3">
                 {(doctorsBySpecialty[form.specialty] || []).map((doc) => (
                   <button
@@ -188,7 +188,7 @@ export default function ReservarPage() {
             <div>
               <h2 className="text-display text-[#1B2A4A] text-2xl font-light mb-6">¿Cuándo te viene bien?</h2>
               <div className="mb-6">
-                <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-2">Fecha preferida</label>
+                <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-2">Fecha preferida</label>
                 <input
                   type="date"
                   min={new Date().toISOString().split('T')[0]}
@@ -198,7 +198,7 @@ export default function ReservarPage() {
                 />
               </div>
               <div>
-                <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-2">Hora preferida</label>
+                <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-2">Hora preferida</label>
                 <div className="grid grid-cols-4 gap-2">
                   {availableTimes.map((t) => (
                     <button
@@ -224,7 +224,7 @@ export default function ReservarPage() {
               <h2 className="text-display text-[#1B2A4A] text-2xl font-light mb-6">Tus datos de contacto</h2>
               <div className="space-y-4">
                 <div>
-                  <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Nombre completo *</label>
+                  <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Nombre completo *</label>
                   <input
                     type="text" required value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -233,7 +233,7 @@ export default function ReservarPage() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Teléfono / WhatsApp *</label>
+                  <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Teléfono / WhatsApp *</label>
                   <input
                     type="tel" required value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
@@ -242,7 +242,7 @@ export default function ReservarPage() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Email</label>
+                  <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Email</label>
                   <input
                     type="email" value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
@@ -251,7 +251,7 @@ export default function ReservarPage() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Describe brevemente tu caso</label>
+                  <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Describe brevemente tu caso</label>
                   <textarea
                     rows={3} value={form.reason}
                     onChange={(e) => setForm({ ...form, reason: e.target.value })}
@@ -277,12 +277,12 @@ export default function ReservarPage() {
                   { label: 'Teléfono', value: form.phone },
                 ].map(({ label, value }) => (
                   <div key={label} className="flex justify-between items-center py-3 border-b border-[#E5E0D8] last:border-0">
-                    <dt className="text-[#6B7280] text-sm">{label}</dt>
-                    <dd className="text-[#1B2A4A] font-medium text-sm">{value}</dd>
+                    <dt className="text-[#6B7280] text-base">{label}</dt>
+                    <dd className="text-[#1B2A4A] font-medium text-base">{value}</dd>
                   </div>
                 ))}
               </dl>
-              <p className="text-[#6B7280] text-xs mb-6">
+              <p className="text-[#6B7280] text-sm mb-6">
                 Al confirmar, recibirás un mensaje por WhatsApp con los detalles de tu cita.
               </p>
             </div>

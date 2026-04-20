@@ -39,14 +39,17 @@ export function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <nav className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-18">
+      <nav className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-24">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-9 h-9 rounded-full bg-[#1B2A4A] flex items-center justify-center">
-            <span className="text-[#C8974A] font-bold text-sm tracking-tight">CC</span>
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/logo-round.svg"
+            alt="Clínica Colombiana"
+            className={`h-20 w-20 transition-all duration-300 ${scrolled ? 'brightness-50' : 'brightness-[2]'}`}
+          />
           <span
-            className={`text-display font-medium text-lg tracking-wide transition-colors ${
+            className={`text-display font-medium text-2xl tracking-wide transition-colors ${
               scrolled ? 'text-[#1B2A4A]' : 'text-white'
             }`}
           >
@@ -60,7 +63,7 @@ export function Navbar() {
             <Link
               key={key}
               href={href}
-              className={`text-sm font-medium tracking-wide transition-colors hover:text-[#C8974A] ${
+              className={`text-base font-medium tracking-wide transition-colors hover:text-[#C8974A] ${
                 scrolled ? 'text-[#1A1A1A]' : 'text-white/90'
               }`}
             >
@@ -73,7 +76,7 @@ export function Navbar() {
         <div className="hidden lg:flex items-center gap-4">
           <Link
             href={altHref}
-            className={`text-xs font-medium uppercase tracking-widest transition-colors ${
+            className={`text-sm font-medium uppercase tracking-widest transition-colors ${
               scrolled ? 'text-[#6B7280]' : 'text-white/70'
             } hover:text-[#C8974A]`}
           >

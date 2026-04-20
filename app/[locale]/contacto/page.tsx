@@ -24,11 +24,11 @@ export default function ContactoPage() {
       {/* Hero */}
       <section className="bg-[#1B2A4A] pt-40 pb-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">Contacto</span>
+          <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">Contacto</span>
           <h1 className="text-display text-white text-5xl lg:text-6xl font-light leading-tight mb-4">
             Estamos para ayudarte
           </h1>
-          <p className="text-white/60 text-lg max-w-xl leading-relaxed">
+          <p className="text-white/60 text-xl max-w-xl leading-relaxed">
             Contáctanos por el canal que prefieras. Respondemos en menos de 2 horas en horario de atención.
           </p>
         </div>
@@ -49,8 +49,8 @@ export default function ContactoPage() {
                     </svg>
                   </div>
                   <div>
-                    <dt className="text-[#1B2A4A] font-medium text-sm mb-0.5">Dirección</dt>
-                    <dd className="text-[#6B7280] text-sm leading-relaxed">
+                    <dt className="text-[#1B2A4A] font-medium text-base mb-0.5">Dirección</dt>
+                    <dd className="text-[#6B7280] text-base leading-relaxed">
                       Carrera 58 No. 137-34, Pisos 1-2<br />Bogotá, Cundinamarca, Colombia
                     </dd>
                   </div>
@@ -63,8 +63,8 @@ export default function ContactoPage() {
                     </svg>
                   </div>
                   <div>
-                    <dt className="text-[#1B2A4A] font-medium text-sm mb-0.5">Teléfonos</dt>
-                    <dd className="text-[#6B7280] text-sm">
+                    <dt className="text-[#1B2A4A] font-medium text-base mb-0.5">Teléfonos</dt>
+                    <dd className="text-[#6B7280] text-base">
                       <a href="tel:+573025555911" className="hover:text-[#C8974A] transition-colors">302-255-5911</a><br />
                       <a href="tel:+573005515669" className="hover:text-[#C8974A] transition-colors">300-551-5669</a>
                     </dd>
@@ -78,8 +78,8 @@ export default function ContactoPage() {
                     </svg>
                   </div>
                   <div>
-                    <dt className="text-[#1B2A4A] font-medium text-sm mb-0.5">Email</dt>
-                    <dd className="text-[#6B7280] text-sm">
+                    <dt className="text-[#1B2A4A] font-medium text-base mb-0.5">Email</dt>
+                    <dd className="text-[#6B7280] text-base">
                       <a href="mailto:clinica.colombianadeprotesisdentales@hotmail.com" className="hover:text-[#C8974A] transition-colors break-all">
                         clinica.colombianadeprotesisdentales@hotmail.com
                       </a>
@@ -94,8 +94,8 @@ export default function ContactoPage() {
                     </svg>
                   </div>
                   <div>
-                    <dt className="text-[#1B2A4A] font-medium text-sm mb-0.5">Horarios</dt>
-                    <dd className="text-[#6B7280] text-sm">
+                    <dt className="text-[#1B2A4A] font-medium text-base mb-0.5">Horarios</dt>
+                    <dd className="text-[#6B7280] text-base">
                       Lunes a Viernes: 8:00 AM – 6:00 PM<br />
                       Sábados: 9:00 AM – 1:00 PM<br />
                       Domingos: Cerrado
@@ -129,7 +129,7 @@ export default function ContactoPage() {
                   </svg>
                 </div>
                 <h3 className="text-display text-[#1B2A4A] text-2xl font-light mb-2">¡Mensaje enviado!</h3>
-                <p className="text-[#6B7280]">Te contactaremos pronto. También puedes escribirnos por WhatsApp para respuesta inmediata.</p>
+                <p className="text-[#6B7280] text-base">Te contactaremos pronto. También puedes escribirnos por WhatsApp para respuesta inmediata.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
@@ -137,7 +137,7 @@ export default function ContactoPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Nombre</label>
+                    <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Nombre</label>
                     <input
                       type="text" required value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -146,7 +146,7 @@ export default function ContactoPage() {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Teléfono</label>
+                    <label className="block text-sm font-medium text-[#1B2A4A] uppercase tracking-wide mb-1.5">Teléfono</label>
                     <input
                       type="tel" required value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}

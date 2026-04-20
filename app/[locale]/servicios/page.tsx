@@ -78,13 +78,13 @@ export default function ServiciosPage() {
       {/* Hero */}
       <section className="bg-[#1B2A4A] pt-40 pb-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">
+          <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
             Especialidades
           </span>
           <h1 className="text-display text-white text-5xl lg:text-6xl font-light leading-tight mb-6">
             Cinco especialidades,<br />un solo equipo
           </h1>
-          <p className="text-white/60 text-lg max-w-xl leading-relaxed">
+          <p className="text-white/60 text-xl max-w-xl leading-relaxed">
             Todos nuestros tratamientos son planificados y ejecutados de forma coordinada por especialistas certificados.
           </p>
         </div>
@@ -111,18 +111,18 @@ export default function ServiciosPage() {
                     <h2 className="text-display text-[#1B2A4A] text-3xl font-light group-hover:text-[#C8974A] transition-colors">
                       {service.name_es}
                     </h2>
-                    <span className="text-[#C8974A] text-xs font-medium uppercase tracking-widest shrink-0 mt-2">
+                    <span className="text-[#C8974A] text-sm font-medium uppercase tracking-widest shrink-0 mt-2">
                       0{i + 1}
                     </span>
                   </div>
 
-                  <p className="text-[#6B7280] leading-relaxed mb-6 max-w-2xl">{service.desc_es}</p>
+                  <p className="text-[#6B7280] text-base leading-relaxed mb-6 max-w-2xl">{service.desc_es}</p>
 
                   <div className="flex flex-wrap gap-2 mb-6">
                     {service.treatments_es.map((t) => (
                       <span
                         key={t}
-                        className="text-xs bg-[#F7F3EE] text-[#1B2A4A] px-3 py-1.5 rounded-full border border-[#E5E0D8]"
+                        className="text-sm bg-[#F7F3EE] text-[#1B2A4A] px-3 py-1.5 rounded-full border border-[#E5E0D8]"
                       >
                         {t}
                       </span>
@@ -143,7 +143,7 @@ export default function ServiciosPage() {
                         </div>
                       ))}
                     </div>
-                    <span className="text-[#6B7280] text-sm">
+                    <span className="text-[#6B7280] text-base">
                       {service.specialists.join(' · ')}
                     </span>
                   </div>
@@ -169,7 +169,7 @@ export default function ServiciosPage() {
           <h2 className="text-display text-[#1B2A4A] text-4xl font-light mb-4">
             ¿No sabes qué tratamiento necesitas?
           </h2>
-          <p className="text-[#6B7280] text-lg mb-8 max-w-lg mx-auto">
+          <p className="text-[#6B7280] text-xl mb-8 max-w-lg mx-auto">
             Agenda una evaluación gratuita y nuestro equipo te orientará.
           </p>
           <Link

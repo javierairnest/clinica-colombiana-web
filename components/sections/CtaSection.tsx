@@ -11,13 +11,13 @@ export function CtaSection() {
 
           <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10">
             <div className="max-w-xl">
-              <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-4">
+              <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
                 Tu primera consulta
               </span>
               <h2 className="text-display text-white text-4xl lg:text-5xl font-light leading-tight mb-4">
                 Empieza hoy con una evaluación personalizada
               </h2>
-              <p className="text-white/60 text-lg leading-relaxed">
+              <p className="text-white/60 text-xl leading-relaxed">
                 Cuéntanos tu caso y nuestro equipo te guiará al tratamiento más adecuado.
                 Respondemos por WhatsApp en menos de 2 horas.
               </p>

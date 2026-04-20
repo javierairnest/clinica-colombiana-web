@@ -20,14 +20,13 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-9 h-9 rounded-full bg-[#C8974A] flex items-center justify-center">
-                <span className="text-white font-bold text-sm tracking-tight">CC</span>
-              </div>
-              <span className="text-display text-white text-xl font-medium">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/logo-round.svg" alt="Clínica Colombiana" className="h-12 w-12 brightness-[2]" />
+              <span className="text-display text-white text-2xl font-medium">
                 Clínica Colombiana
               </span>
             </div>
-            <p className="text-sm leading-relaxed text-white/60 max-w-xs">
+            <p className="text-base leading-relaxed text-white/60 max-w-xs">
               {t('tagline')}
             </p>
             <div className="mt-6 flex gap-4">
@@ -35,7 +34,7 @@ export function Footer() {
                 href="https://instagram.com/clinicadeprotesis"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/50 hover:text-[#C8974A] transition-colors text-sm"
+                className="text-white/50 hover:text-[#C8974A] transition-colors text-base"
               >
                 Instagram
               </a>
@@ -43,7 +42,7 @@ export function Footer() {
                 href="https://tiktok.com/@ccpd264"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/50 hover:text-[#C8974A] transition-colors text-sm"
+                className="text-white/50 hover:text-[#C8974A] transition-colors text-base"
               >
                 TikTok
               </a>
@@ -52,7 +51,7 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="text-white text-sm font-semibold uppercase tracking-widest mb-5">
+            <h4 className="text-white text-base font-semibold uppercase tracking-widest mb-5">
               Servicios
             </h4>
             <ul className="space-y-3">
@@ -60,7 +59,7 @@ export function Footer() {
                 <li key={s.href}>
                   <Link
                     href={s.href}
-                    className="text-sm text-white/60 hover:text-[#C8974A] transition-colors"
+                    className="text-base text-white/60 hover:text-[#C8974A] transition-colors"
                   >
                     {s.label}
                   </Link>
@@ -71,10 +70,10 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="text-white text-sm font-semibold uppercase tracking-widest mb-5">
+            <h4 className="text-white text-base font-semibold uppercase tracking-widest mb-5">
               Contacto
             </h4>
-            <address className="not-italic space-y-3 text-sm text-white/60">
+            <address className="not-italic space-y-3 text-base text-white/60">
               <p>{ct('address')}</p>
               <p>{ct('hours_weekday')}</p>
               <p>{ct('hours_saturday')}</p>
@@ -94,7 +93,7 @@ export function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40">
+        <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/40">
           <p>© {new Date().getFullYear()} Clínica Colombiana de Prótesis Dentales. {t('rights')}</p>
           <div className="flex gap-6">
             <Link href="/politica-privacidad" className="hover:text-white/70 transition-colors">

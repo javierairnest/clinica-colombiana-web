@@ -47,13 +47,13 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-2xl mb-16">
-          <span className="text-[#C8974A] text-xs font-semibold uppercase tracking-widest block mb-3">
+          <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-3">
             Especialidades
           </span>
           <h2 className="text-display text-[#1B2A4A] text-4xl lg:text-5xl font-light mb-4">
             {t('title')}
           </h2>
-          <p className="text-[#6B7280] text-lg leading-relaxed">
+          <p className="text-[#6B7280] text-xl leading-relaxed">
             {t('subtitle')}
           </p>
         </div>
@@ -78,11 +78,11 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
                 {t(service.key)}
               </h3>
 
-              <p className="text-[#6B7280] text-sm leading-relaxed mb-6">
+              <p className="text-[#6B7280] text-base leading-relaxed mb-6">
                 {locale === 'en' ? service.desc_en : service.desc_es}
               </p>
 
-              <span className="text-[#C8974A] text-sm font-medium inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+              <span className="text-[#C8974A] text-base font-medium inline-flex items-center gap-2 group-hover:gap-3 transition-all">
                 {t('cta')}
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
@@ -103,7 +103,7 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
             </div>
             <Link
               href="/reservar"
-              className="inline-flex items-center gap-2 bg-[#C8974A] text-white text-sm font-medium px-5 py-3 rounded-lg hover:bg-[#B8843A] transition-colors"
+              className="inline-flex items-center gap-2 bg-[#C8974A] text-white text-base font-medium px-5 py-3 rounded-lg hover:bg-[#B8843A] transition-colors"
             >
               Reservar consulta
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">

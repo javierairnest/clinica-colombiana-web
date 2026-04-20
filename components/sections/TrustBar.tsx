@@ -12,8 +12,8 @@ export function TrustBar() {
         <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-4">
           {items.map((item, i) => (
             <div key={i} className="flex items-center gap-3">
-              <span className="text-[#C8974A] text-xs">{item.icon}</span>
-              <span className="text-white/70 text-sm">{item.label}</span>
+              <span className="text-[#C8974A] text-sm">{item.icon}</span>
+              <span className="text-white/70 text-base">{item.label}</span>
             </div>
           ))}
         </div>
