@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "services": "Servicios",
+    "doctors": "Doctores",
+    "contact": "Contacto",
+    "book": "Reservar Cita"
+  },
+  "hero": {
+    "tagline": "20 años de excelencia dental",
+    "headline": "Donde la experiencia se convierte en confianza",
+    "subheadline": "Especialistas en rehabilitación oral, implantología y estética dental en Bogotá.",
+    "cta_primary": "Reservar Cita",
+    "cta_secondary": "Conocer Servicios"
+  },
+  "services": {
+    "title": "Nuestras Especialidades",
+    "subtitle": "Cinco especialidades bajo un mismo techo, coordinadas por un equipo de expertos.",
+    "rehabilitacion": "Rehabilitación Oral",
+    "implantologia": "Implantología",
+    "endodoncia": "Endodoncia",
+    "periodoncia": "Periodoncia",
+    "ortodoncia": "Ortodoncia",
+    "cta": "Ver más"
+  },
+  "stats": {
+    "years": "Años de experiencia",
+    "patients": "Pacientes atendidos",
+    "specialists": "Especialistas",
+    "services": "Especialidades",
+    "satisfaction": "Satisfacción del paciente"
+  },
+  "booking": {
+    "title": "Reserva tu Cita",
+    "subtitle": "Cuéntanos tu caso y te conectamos con el especialista indicado.",
+    "step_specialty": "Especialidad",
+    "step_doctor": "Doctor",
+    "step_datetime": "Fecha y Hora",
+    "step_info": "Tus Datos",
+    "step_confirm": "Confirmación",
+    "reason_placeholder": "¿Cuál es el motivo de tu consulta?",
+    "name": "Nombre completo",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "submit": "Confirmar Cita",
+    "success": "¡Cita solicitada! Te contactaremos para confirmar.",
+    "ai_suggestion": "Basado en tu consulta, te sugerimos:"
+  },
+  "chat": {
+    "title": "Asistente CCPD",
+    "greeting": "Hola, soy el asistente de Clínica Colombiana. ¿En qué puedo ayudarte hoy?",
+    "placeholder": "Escribe tu pregunta...",
+    "disclaimer": "Este asistente no reemplaza la consulta médica profesional."
+  },
+  "footer": {
+    "tagline": "Especialistas en rehabilitación oral desde 2006.",
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "quality": "Políticas de Calidad",
+    "patient_safety": "Seguridad del Paciente"
+  },
+  "contact": {
+    "address": "Cra 58 No. 137-34, Pisos 1 y 2, Bogotá",
+    "hours_weekday": "Lunes a Viernes: 8:00 AM – 6:00 PM",
+    "hours_saturday": "Sábados: 9:00 AM – 1:00 PM",
+    "whatsapp": "WhatsApp"
+  }
+}
