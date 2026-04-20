@@ -8,12 +8,12 @@ export const metadata: Metadata = {
 };
 
 const values = [
-  { title: 'Calidad', desc: 'Excelencia profesional en personal, materiales, equipos e infraestructura.' },
-  { title: 'Pasión', desc: 'Atención meticulosa al detalle y compromiso con el alto rendimiento.' },
-  { title: 'Trabajo en equipo', desc: 'Esfuerzo coordinado enfocado en la satisfacción del paciente.' },
-  { title: 'Honestidad', desc: 'Práctica transparente y comunicación veraz en cada diagnóstico.' },
-  { title: 'Puntualidad', desc: 'Respeto por el tiempo de nuestros pacientes en cada cita.' },
-  { title: 'Satisfacción', desc: 'Entrega de una experiencia de salud de calidad en cada visita.' },
+  { title: 'Calidad', desc: 'Personal, materiales e infraestructura de primer nivel, sin excepciones.' },
+  { title: 'Pasión', desc: 'Atención al detalle y compromiso total con cada resultado.' },
+  { title: 'Trabajo en equipo', desc: 'Coordinación multidisciplinaria enfocada en tu tratamiento.' },
+  { title: 'Honestidad', desc: 'Diagnósticos y planes de tratamiento 100% transparentes.' },
+  { title: 'Puntualidad', desc: 'Respetamos tu tiempo — en cada cita, siempre.' },
+  { title: 'Satisfacción', desc: 'Tu bienestar es la única medida de nuestro éxito.' },
 ];
 
 export default function NosotrosPage() {
@@ -29,7 +29,7 @@ export default function NosotrosPage() {
             20 años cuidando sonrisas en Bogotá
           </h1>
           <p className="text-white/60 text-xl leading-relaxed max-w-2xl">
-            Fundada en 2006 por la Dra. Francy Figueroa, somos una clínica dental especializada registrada ante la Secretaría de Salud de Bogotá, con un equipo de 8 especialistas comprometidos con tu bienestar.
+            Fundada en 2006 por la Dra. Francy Figueroa. Registrada ante la Secretaría de Salud de Bogotá. 8 especialistas certificados, 5 especialidades bajo un mismo techo.
           </p>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function NosotrosPage() {
               Misión
             </span>
             <p className="text-display text-[#1B2A4A] text-2xl font-light leading-relaxed">
-              "Ofrecer servicios odontológicos especializados desarrollados con criterios tecnológicos y talento humano altamente calificado, a precios accesibles y con infraestructura moderna."
+              "Servicios odontológicos especializados, tecnología moderna y talento humano de primer nivel — a precios accesibles."
             </p>
           </div>
           <div className="bg-[#1B2A4A] rounded-2xl p-10">
@@ -50,7 +50,7 @@ export default function NosotrosPage() {
               Visión
             </span>
             <p className="text-display text-white text-2xl font-light leading-relaxed">
-              "Ser reconocidos como una de las clínicas dentales líderes en Bogotá, brindando una excelente alternativa profesional caracterizada por la calidad y el trato cálido."
+              "Ser la clínica dental de referencia en Bogotá — reconocida por la calidad de sus tratamientos y el trato humano cercano."
             </p>
           </div>
         </div>

@@ -3,15 +3,16 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { JsonLd } from '@/lib/schema-markup';
+import { ServiceIcon } from '@/components/icons/ServiceIcon';
 
 export const dynamic = 'force-dynamic';
 
 const allServices = [
-  { slug: 'rehabilitacion-oral', icon: '◈', name_es: 'Rehabilitación Oral' },
-  { slug: 'implantologia', icon: '◎', name_es: 'Implantología' },
-  { slug: 'endodoncia', icon: '⬡', name_es: 'Endodoncia' },
-  { slug: 'periodoncia', icon: '◇', name_es: 'Periodoncia' },
-  { slug: 'ortodoncia', icon: '△', name_es: 'Ortodoncia' },
+  { slug: 'rehabilitacion-oral', name_es: 'Rehabilitación Oral' },
+  { slug: 'implantologia',       name_es: 'Implantología' },
+  { slug: 'endodoncia',          name_es: 'Endodoncia' },
+  { slug: 'periodoncia',         name_es: 'Periodoncia' },
+  { slug: 'ortodoncia',          name_es: 'Ortodoncia' },
 ];
 
 const servicesData: Record<string, {
@@ -325,7 +326,9 @@ export default async function ServicePage({
             Todos los servicios
           </Link>
           <div className="flex items-start gap-6">
-            <span className="text-[#C8974A] text-4xl mt-1 shrink-0">{service.icon}</span>
+            <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-[#C8974A] shrink-0 mt-1">
+              <ServiceIcon slug={slug} size={26} />
+            </div>
             <div>
               <h1 className="text-display text-white text-5xl lg:text-6xl font-light leading-tight mb-3">
                 {service.name_es}
@@ -378,7 +381,7 @@ export default async function ServicePage({
                     <span className="text-[#C8974A] text-sm font-semibold">{p.step}</span>
                   </div>
                   <h3 className="text-[#1B2A4A] font-semibold text-base mb-2">{p.title}</h3>
-                  <p className="text-[#6B7280] text-sm leading-relaxed">{p.desc}</p>
+                  <p className="text-[#6B7280] text-base leading-relaxed">{p.desc}</p>
                 </div>
               </div>
             ))}
@@ -408,7 +411,7 @@ export default async function ServicePage({
                     >
                       <div className="w-6 h-0.5 bg-[#C8974A] mb-3" />
                       <h3 className="text-[#1B2A4A] font-semibold text-base mb-2">{t.name}</h3>
-                      <p className="text-[#6B7280] text-sm leading-relaxed">{t.desc}</p>
+                      <p className="text-[#6B7280] text-base leading-relaxed">{t.desc}</p>
                     </div>
                   ))}
                 </div>
@@ -561,7 +564,7 @@ export default async function ServicePage({
                 href={`/servicios/${s.slug}`}
                 className="group flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#C8974A]/40 rounded-xl px-4 py-4 transition-all"
               >
-                <span className="text-[#C8974A] text-lg">{s.icon}</span>
+                <span className="text-[#C8974A]"><ServiceIcon slug={s.slug} size={18} /></span>
                 <span className="text-white/80 text-sm font-medium group-hover:text-white transition-colors">
                   {s.name_es}
                 </span>

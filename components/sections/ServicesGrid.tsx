@@ -1,39 +1,35 @@
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
+import { ServiceIcon } from '@/components/icons/ServiceIcon';
 
 const services = [
   {
     key: 'rehabilitacion',
     slug: 'rehabilitacion-oral',
-    icon: '◈',
     desc_es: 'Restauramos tu sonrisa combinando múltiples tratamientos para devolverte función y estética.',
     desc_en: 'We restore your smile combining multiple treatments to return function and aesthetics.',
   },
   {
     key: 'implantologia',
     slug: 'implantologia',
-    icon: '◎',
     desc_es: 'Solución permanente para dientes perdidos. Implantes de titanio con resultados naturales.',
     desc_en: 'Permanent solution for missing teeth. Titanium implants with natural results.',
   },
   {
     key: 'endodoncia',
     slug: 'endodoncia',
-    icon: '⬡',
     desc_es: 'Salvamos tus dientes naturales tratando infecciones profundas sin extracciones.',
     desc_en: 'We save your natural teeth by treating deep infections without extractions.',
   },
   {
     key: 'periodoncia',
     slug: 'periodoncia',
-    icon: '◇',
     desc_es: 'Cuidamos las encías y el hueso que sostienen tus dientes. La base de una sonrisa saludable.',
     desc_en: 'We care for the gums and bone that support your teeth. The foundation of a healthy smile.',
   },
   {
     key: 'ortodoncia',
     slug: 'ortodoncia',
-    icon: '△',
     desc_es: 'Alineamos dientes y mandíbula para mejorar función, higiene y estética.',
     desc_en: 'We align teeth and jaw to improve function, hygiene and aesthetics.',
   },
@@ -71,7 +67,9 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
               <div className="absolute top-0 left-0 w-full h-0.5 bg-[#C8974A] scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
 
               <div className="mb-6">
-                <span className="text-[#C8974A] text-3xl">{service.icon}</span>
+                <div className="w-11 h-11 rounded-xl bg-[#F7F3EE] flex items-center justify-center text-[#C8974A]">
+                  <ServiceIcon slug={service.slug} size={22} />
+                </div>
               </div>
 
               <h3 className="text-display text-[#1B2A4A] text-2xl font-light mb-3">
@@ -97,8 +95,8 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
               <h3 className="text-display text-white text-2xl font-light mb-3">
                 ¿No sabes qué necesitas?
               </h3>
-              <p className="text-white/60 text-sm leading-relaxed mb-6">
-                Nuestro asistente inteligente te orienta al especialista indicado en minutos.
+              <p className="text-white/60 text-base leading-relaxed mb-6">
+                Te orientamos al especialista indicado en minutos, sin compromiso.
               </p>
             </div>
             <Link

@@ -26,10 +26,10 @@ export default function ContactoPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">Contacto</span>
           <h1 className="text-display text-white text-5xl lg:text-6xl font-light leading-tight mb-4">
-            Estamos para ayudarte
+            Hablemos
           </h1>
           <p className="text-white/60 text-xl max-w-xl leading-relaxed">
-            Contáctanos por el canal que prefieras. Respondemos en menos de 2 horas en horario de atención.
+            Escríbenos por WhatsApp o déjanos un mensaje. Respondemos antes de 2 horas en horario de atención.
           </p>
         </div>
       </section>

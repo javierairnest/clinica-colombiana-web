@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd } from '@/lib/schema-markup';
+import { ServiceIcon } from '@/components/icons/ServiceIcon';
 
 export const metadata: Metadata = {
   title: 'Servicios Dentales Especializados',
@@ -13,7 +14,6 @@ const services = [
     slug: 'rehabilitacion-oral',
     name_es: 'Rehabilitación Oral',
     name_en: 'Oral Rehabilitation',
-    icon: '◈',
     desc_es:
       'Restauramos la función y estética de tu sonrisa combinando coronas de zirconio, prótesis, carillas y diseño de sonrisa personalizado.',
     treatments_es: ['Coronas de zirconio', 'Prótesis removibles e híbridas', 'Diseño de sonrisa', 'Carillas dentales', 'Blanqueamiento dental'],
@@ -23,7 +23,6 @@ const services = [
     slug: 'implantologia',
     name_es: 'Implantología',
     name_en: 'Implantology',
-    icon: '◎',
     desc_es:
       'Solución permanente para dientes perdidos. Implantes de titanio que se integran al hueso para soportar prótesis fijas o removibles.',
     treatments_es: ['Colocación de implantes', 'Elevación de seno maxilar', 'Regeneración ósea', 'Extracciones preparatorias'],
@@ -33,7 +32,6 @@ const services = [
     slug: 'endodoncia',
     name_es: 'Endodoncia',
     name_en: 'Endodontics',
-    icon: '⬡',
     desc_es:
       'Salvamos tus dientes naturales eliminando infecciones profundas. Tratamiento de conductos con alta tasa de éxito y mínimas molestias.',
     treatments_es: ['Tratamiento de conductos', 'Cirugía apical', 'Blanqueamiento intracameral'],
@@ -43,7 +41,6 @@ const services = [
     slug: 'periodoncia',
     name_es: 'Periodoncia',
     name_en: 'Periodontics',
-    icon: '◇',
     desc_es:
       'Prevenimos y tratamos enfermedades de encías y hueso que sostienen tus dientes. La base de una sonrisa saludable.',
     treatments_es: ['Raspado y alisado radicular', 'Cirugía periodontal', 'Alargamiento de corona', 'Injertos de tejido conectivo'],
@@ -53,7 +50,6 @@ const services = [
     slug: 'ortodoncia',
     name_es: 'Ortodoncia',
     name_en: 'Orthodontics',
-    icon: '△',
     desc_es:
       'Alineamos dientes y mandíbula para mejorar función, higiene y estética. Brackets metálicos, cerámicos y alineadores invisibles.',
     treatments_es: ['Brackets metálicos', 'Brackets cerámicos', 'Alineadores invisibles'],
@@ -101,8 +97,8 @@ export default function ServiciosPage() {
             >
               <div className="flex flex-col lg:flex-row lg:items-start gap-8">
                 <div className="shrink-0">
-                  <div className="w-14 h-14 rounded-xl bg-[#F7F3EE] flex items-center justify-center">
-                    <span className="text-[#C8974A] text-2xl">{service.icon}</span>
+                  <div className="w-14 h-14 rounded-xl bg-[#F7F3EE] flex items-center justify-center text-[#C8974A]">
+                    <ServiceIcon slug={service.slug} size={26} />
                   </div>
                 </div>
 
