@@ -91,5 +91,31 @@
     "title": "Start today with a personalized assessment",
     "desc": "Tell us your case and our team will guide you to the right treatment. We respond via WhatsApp in under 2 hours.",
     "book": "Book Appointment"
+  },
+  "why_us": {
+    "label": "Why choose us",
+    "title": "The experience that makes the difference",
+    "p1_title": "20 years of experience",
+    "p1_desc": "Since 2006 we've accompanied thousands of patients with the same standards of excellence — simple and complex cases, always with the same rigour.",
+    "p2_title": "Certified quality",
+    "p2_desc": "Registered with Bogotá's Secretary of Health. State-of-the-art equipment and premium materials. No exceptions.",
+    "p3_title": "Multidisciplinary team",
+    "p3_desc": "8 specialists, 5 specialties under one roof. Real coordination between experts for comprehensive diagnoses and efficient treatments."
+  },
+  "stats_section": {
+    "label": "Clínica Colombiana by the numbers",
+    "stat1_value": "20+",
+    "stat1_label": "Years of practice",
+    "stat2_value": "+3,000",
+    "stat2_label": "Patients treated",
+    "stat3_value": "+800",
+    "stat3_label": "Implants placed",
+    "stat4_value": "+400",
+    "stat4_label": "Smile designs"
+  },
+  "testimonials": {
+    "label": "Verified reviews",
+    "title": "What our patients say",
+    "subtitle": "Over 3,000 patients trust our team. Here are some of their experiences."
   }
 }

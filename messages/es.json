@@ -91,5 +91,31 @@
     "title": "Empieza hoy con una evaluación personalizada",
     "desc": "Cuéntanos tu caso y nuestro equipo te guiará al tratamiento más adecuado. Respondemos por WhatsApp en menos de 2 horas.",
     "book": "Reservar Cita"
+  },
+  "why_us": {
+    "label": "Por qué elegirnos",
+    "title": "La experiencia que marca la diferencia",
+    "p1_title": "20 años de experiencia",
+    "p1_desc": "Desde 2006 hemos acompañado a miles de pacientes con los mismos estándares de excelencia — casos simples y complejos, con el mismo rigor.",
+    "p2_title": "Calidad certificada",
+    "p2_desc": "Registrados ante la Secretaría de Salud de Bogotá. Equipos de última generación y materiales de primer nivel. Sin concesiones.",
+    "p3_title": "Equipo multidisciplinar",
+    "p3_desc": "8 especialistas, 5 especialidades bajo un mismo techo. Coordinación real entre expertos para diagnósticos integrales y tratamientos eficientes."
+  },
+  "stats_section": {
+    "label": "Clínica Colombiana en números",
+    "stat1_value": "20+",
+    "stat1_label": "Años de trayectoria",
+    "stat2_value": "+3.000",
+    "stat2_label": "Pacientes atendidos",
+    "stat3_value": "+800",
+    "stat3_label": "Implantes colocados",
+    "stat4_value": "+400",
+    "stat4_label": "Diseños de sonrisa"
+  },
+  "testimonials": {
+    "label": "Reseñas verificadas",
+    "title": "Lo que dicen nuestros pacientes",
+    "subtitle": "Más de 3.000 pacientes confían en nuestro equipo. Estas son algunas de sus experiencias."
   }
 }

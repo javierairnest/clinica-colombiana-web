@@ -1,8 +1,11 @@
 import type { Metadata } from 'next';
 import { Hero } from '@/components/sections/Hero';
 import { TrustBar } from '@/components/sections/TrustBar';
+import { WhyUsSection } from '@/components/sections/WhyUsSection';
 import { ServicesGrid } from '@/components/sections/ServicesGrid';
+import { StatsSection } from '@/components/sections/StatsSection';
 import { DoctorsPreview } from '@/components/sections/DoctorsPreview';
+import { TestimonialsSection } from '@/components/sections/TestimonialsSection';
 import { CtaSection } from '@/components/sections/CtaSection';
 import { JsonLd } from '@/lib/schema-markup';
 
@@ -72,8 +75,11 @@ export default async function HomePage({
       <JsonLd data={clinicSchema} />
       <Hero />
       <TrustBar />
+      <WhyUsSection />
       <ServicesGrid />
+      <StatsSection />
       <DoctorsPreview />
+      <TestimonialsSection />
       <CtaSection />
     </>
   );

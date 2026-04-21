@@ -102,6 +102,9 @@ export function Footer() {
             <Link href="/politica-calidad" className="hover:text-white/70 transition-colors">
               {t('quality')}
             </Link>
+            <Link href="/seguridad-del-paciente" className="hover:text-white/70 transition-colors">
+              {t('patient_safety')}
+            </Link>
           </div>
         </div>
       </div>

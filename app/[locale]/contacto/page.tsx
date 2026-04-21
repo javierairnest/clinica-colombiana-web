@@ -200,6 +200,31 @@ export default function ContactoPage() {
           </div>
         </div>
       </section>
+
+      {/* Google Maps */}
+      <section className="bg-white">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-4">
+          <div className="flex items-center gap-3 mb-4">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" className="text-[#C8974A] shrink-0">
+              <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke="currentColor" strokeWidth="1.5"/>
+              <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke="currentColor" strokeWidth="1.5"/>
+            </svg>
+            <p className="text-[#1B2A4A] font-medium">Carrera 58 No. 137-34, Pisos 1 y 2 — Bogotá, Colombia</p>
+          </div>
+        </div>
+        <div className="w-full h-[420px]">
+          <iframe
+            title="Ubicación Clínica Colombiana de Prótesis Dentales"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.0!2d-74.0571!3d4.7458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCl%C3%ADnica+Colombiana+de+Pr%C3%B3tesis+Dentales%2C+Cra.+58+%23137-34%2C+Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1700000000000!5m2!1ses!2sco"
+            width="100%"
+            height="100%"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+      </section>
     </>
   );
 }
