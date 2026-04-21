@@ -117,6 +117,26 @@ export function Navbar() {
           <Button href="/reservar" size="md" variant="accent" className="w-full mt-2">
             {t('book')}
           </Button>
+          <div className="flex items-center gap-3 pt-2 border-t border-[#E5E0D8]">
+            <span className="text-[#6B7280] text-sm">Language:</span>
+            <IntlLink
+              href={pathname}
+              locale="es"
+              className={`text-sm font-medium uppercase tracking-widest transition-colors ${locale === 'es' ? 'text-[#1B2A4A]' : 'text-[#9CA3AF] hover:text-[#C8974A]'}`}
+              onClick={() => setMenuOpen(false)}
+            >
+              ES
+            </IntlLink>
+            <span className="text-[#D1D5DB]">|</span>
+            <IntlLink
+              href={pathname}
+              locale="en"
+              className={`text-sm font-medium uppercase tracking-widest transition-colors ${locale === 'en' ? 'text-[#1B2A4A]' : 'text-[#9CA3AF] hover:text-[#C8974A]'}`}
+              onClick={() => setMenuOpen(false)}
+            >
+              EN
+            </IntlLink>
+          </div>
         </div>
       )}
     </header>

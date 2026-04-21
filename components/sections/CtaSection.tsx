@@ -1,6 +1,9 @@
+import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/Button';
 
 export function CtaSection() {
+  const t = useTranslations('cta_section');
+
   return (
     <section className="bg-[#F7F3EE] py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -12,19 +15,18 @@ export function CtaSection() {
           <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10">
             <div className="max-w-xl">
               <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-4">
-                Tu primera consulta
+                {t('label')}
               </span>
               <h2 className="text-display text-white text-4xl lg:text-5xl font-light leading-tight mb-4">
-                Empieza hoy con una evaluación personalizada
+                {t('title')}
               </h2>
               <p className="text-white/60 text-xl leading-relaxed">
-                Cuéntanos tu caso y nuestro equipo te guiará al tratamiento más adecuado.
-                Respondemos por WhatsApp en menos de 2 horas.
+                {t('desc')}
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0">
               <Button href="/reservar" variant="accent" size="lg">
-                Reservar Cita
+                {t('book')}
               </Button>
               <a
                 href="https://wa.me/573005515669"

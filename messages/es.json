@@ -65,5 +65,31 @@
     "hours_weekday": "Lunes a Viernes: 8:00 AM – 6:00 PM",
     "hours_saturday": "Sábados: 9:00 AM – 1:00 PM",
     "whatsapp": "WhatsApp"
+  },
+  "trustbar": {
+    "item1": "Registrada ante la Secretaría de Salud de Bogotá",
+    "item2": "8 especialistas en odontología",
+    "item3": "Tecnología de última generación",
+    "item4": "Atención personalizada en cada caso"
+  },
+  "services_section": {
+    "label": "Especialidades",
+    "cta_title": "¿No sabes qué necesitas?",
+    "cta_desc": "Te orientamos al especialista indicado en minutos, sin compromiso.",
+    "cta_button": "Reservar consulta"
+  },
+  "doctors_section": {
+    "label": "El equipo",
+    "title": "Especialistas con experiencia comprobada",
+    "view_all": "Ver todo el equipo",
+    "specialty_implantologia": "Implantología Oral",
+    "specialty_rehabilitacion": "Rehabilitación Oral",
+    "specialty_endodoncia": "Endodoncia"
+  },
+  "cta_section": {
+    "label": "Tu primera consulta",
+    "title": "Empieza hoy con una evaluación personalizada",
+    "desc": "Cuéntanos tu caso y nuestro equipo te guiará al tratamiento más adecuado. Respondemos por WhatsApp en menos de 2 horas.",
+    "book": "Reservar Cita"
   }
 }

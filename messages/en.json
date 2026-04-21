@@ -65,5 +65,31 @@
     "hours_weekday": "Monday to Friday: 8:00 AM – 6:00 PM",
     "hours_saturday": "Saturdays: 9:00 AM – 1:00 PM",
     "whatsapp": "WhatsApp"
+  },
+  "trustbar": {
+    "item1": "Registered with the Bogotá Secretary of Health",
+    "item2": "8 dental specialists",
+    "item3": "State-of-the-art technology",
+    "item4": "Personalized care for every patient"
+  },
+  "services_section": {
+    "label": "Specialties",
+    "cta_title": "Not sure what you need?",
+    "cta_desc": "We'll guide you to the right specialist in minutes, no commitment.",
+    "cta_button": "Book a consultation"
+  },
+  "doctors_section": {
+    "label": "Our Team",
+    "title": "Specialists with proven experience",
+    "view_all": "View full team",
+    "specialty_implantologia": "Oral Implantology",
+    "specialty_rehabilitacion": "Oral Rehabilitation",
+    "specialty_endodoncia": "Endodontics"
+  },
+  "cta_section": {
+    "label": "Your first appointment",
+    "title": "Start today with a personalized assessment",
+    "desc": "Tell us your case and our team will guide you to the right treatment. We respond via WhatsApp in under 2 hours.",
+    "book": "Book Appointment"
   }
 }

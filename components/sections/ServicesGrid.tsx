@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { ServiceIcon } from '@/components/icons/ServiceIcon';
 
 const services = [
@@ -35,8 +35,10 @@ const services = [
   },
 ];
 
-export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
+export function ServicesGrid() {
   const t = useTranslations('services');
+  const ts = useTranslations('services_section');
+  const locale = useLocale();
 
   return (
     <section className="bg-[#F7F3EE] py-24 lg:py-32">
@@ -44,7 +46,7 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
         {/* Header */}
         <div className="max-w-2xl mb-16">
           <span className="text-[#C8974A] text-sm font-semibold uppercase tracking-widest block mb-3">
-            Especialidades
+            {ts('label')}
           </span>
           <h2 className="text-display text-[#1B2A4A] text-4xl lg:text-5xl font-light mb-4">
             {t('title')}
@@ -93,17 +95,17 @@ export function ServicesGrid({ locale = 'es' }: { locale?: string }) {
           <div className="bg-[#1B2A4A] rounded-xl p-8 flex flex-col justify-between">
             <div>
               <h3 className="text-display text-white text-2xl font-light mb-3">
-                ¿No sabes qué necesitas?
+                {ts('cta_title')}
               </h3>
               <p className="text-white/60 text-base leading-relaxed mb-6">
-                Te orientamos al especialista indicado en minutos, sin compromiso.
+                {ts('cta_desc')}
               </p>
             </div>
             <Link
               href="/reservar"
               className="inline-flex items-center gap-2 bg-[#C8974A] text-white text-base font-medium px-5 py-3 rounded-lg hover:bg-[#B8843A] transition-colors"
             >
-              Reservar consulta
+              {ts('cta_button')}
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>

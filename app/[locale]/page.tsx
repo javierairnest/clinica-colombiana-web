@@ -72,7 +72,7 @@ export default async function HomePage({
       <JsonLd data={clinicSchema} />
       <Hero />
       <TrustBar />
-      <ServicesGrid locale={locale} />
+      <ServicesGrid />
       <DoctorsPreview />
       <CtaSection />
     </>
