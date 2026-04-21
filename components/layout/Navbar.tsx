@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
-import { usePathname } from 'next/navigation';
+import { Link as IntlLink, usePathname } from '@/i18n/navigation';
 import { Button } from '@/components/ui/Button';
 
 const navLinks = [
@@ -27,9 +27,6 @@ export function Navbar() {
   }, []);
 
   const altLocale = locale === 'es' ? 'en' : 'es';
-  const altHref = locale === 'es'
-    ? `/en${pathname}`
-    : pathname.replace(/^\/en/, '') || '/';
 
   return (
     <header
@@ -74,14 +71,15 @@ export function Navbar() {
 
         {/* Right actions */}
         <div className="hidden lg:flex items-center gap-4">
-          <Link
-            href={altHref}
+          <IntlLink
+            href={pathname}
+            locale={altLocale}
             className={`text-sm font-medium uppercase tracking-widest transition-colors ${
               scrolled ? 'text-[#6B7280]' : 'text-white/70'
             } hover:text-[#C8974A]`}
           >
             {altLocale.toUpperCase()}
-          </Link>
+          </IntlLink>
           <Button href="/reservar" size="sm" variant="accent">
             {t('book')}
           </Button>
